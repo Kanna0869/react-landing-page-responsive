@@ -54,7 +54,7 @@ export const Hero = () => {
                                 </svg>
                             </span>
                             <input type="email"
-                                placeholder="Kanna@gmail.com"
+                                placeholder="johndoe@gmail.com"
                                 className="w-full py-3 outline-none bg-transparent"
                             />
                             <Button className="min-w-max text-white">
